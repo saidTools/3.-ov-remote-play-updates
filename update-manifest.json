@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.6",
+  "version": "0.1.7",
   "releasedAt": "2026-12-29",
-  "notes": "OV Remote Play v0.1.6 - Auto-reconnect (Room & Stream), Fast/Balanced/Quality + adaptive auto quality, Room QR code & invite parser, mini stream HUD, background update check with download progress bar, unified EN/AR (RTL)/FR i18n, NSIS branding fix, desktop shortcut helper, and Copy Diagnostics.",
+  "notes": "OV Remote Play v0.1.7 - Simplified UI: removed redundant About/Overview (Host) and About/Home (Guest) pages, merged Players & Controllers into one page, default landing on Host Room / Join Room, and cleaned outdated portable/stream text.",
   "unified": {
     "fileName": "OV-Remote-Play.exe",
-    "url": "https://github.com/saidTools/3.-ov-remote-play-updates/releases/download/v0.1.6/OV-Remote-Play.exe",
-    "sha256": "efdcb24c4465f79e6b34ed14b3f3a953cb760c92f69e4f4f96b7df520591afc3",
-    "size": 17332736
+    "url": "https://github.com/saidTools/3.-ov-remote-play-updates/releases/download/v0.1.7/OV-Remote-Play.exe",
+    "sha256": "19bac89fbea11e36b1fc3546ca498e22d5cd55bccc8ebe3e3a7204239f9c944a",
+    "size": 17330688
   }
 }
