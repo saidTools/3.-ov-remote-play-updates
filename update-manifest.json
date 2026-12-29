@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.4",
+  "version": "0.1.5",
   "releasedAt": "2026-12-29",
-  "notes": "OV Remote Play v0.1.4 - mode-selection backdrop only (controller silhouette removed).",
+  "notes": "OV Remote Play v0.1.5 - auto-align PES 2018 guest controller slots with the host pad layout (DirectInput mode), with backup.",
   "unified": {
     "fileName": "OV-Remote-Play.exe",
-    "url": "https://github.com/saidTools/3.-ov-remote-play-updates/releases/download/v0.1.4/OV-Remote-Play.exe",
-    "sha256": "63fd7f7b10839d8a9c1119433034b20897bec53e8a7a4efda90a7ab3efffef85",
-    "size": 17289216
+    "url": "https://github.com/saidTools/3.-ov-remote-play-updates/releases/download/v0.1.5/OV-Remote-Play.exe",
+    "sha256": "259706c0475d7c7c6bca37da53efe9bc858afcf14c6a4572d9e0fac958466600",
+    "size": 17299968
   }
 }
