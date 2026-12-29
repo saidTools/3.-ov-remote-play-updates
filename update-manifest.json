@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.0",
+  "version": "0.1.2",
   "releasedAt": "2026-12-29",
-  "notes": "First unified release: Host + Guest + embedded ZeroTier stream engine in one exe, with online updates.",
+  "notes": "OV Remote Play v0.1.2 - unified portable app with automatic online updates over GitHub Releases.",
   "unified": {
     "fileName": "OV-Remote-Play.exe",
-    "url": "https://github.com/saidTools/3.-ov-remote-play-updates/releases/download/v0.1.0/OV-Remote-Play.exe",
-    "sha256": "f09b48f44e7a91b04f09f7078f34fde9489d8d7547e1a67f3432679c1788848e",
+    "url": "https://github.com/saidTools/3.-ov-remote-play-updates/releases/download/v0.1.2/OV-Remote-Play.exe",
+    "sha256": "33531ec9ac29d09164afec70c55c210b62f08ff3974f13daf5367660b3b250bc",
     "size": 17286144
   }
 }
