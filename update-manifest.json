@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "0.1.7",
+  "version": "0.1.8",
   "releasedAt": "2026-12-29",
-  "notes": "OV Remote Play v0.1.7 - Simplified UI: removed redundant About/Overview (Host) and About/Home (Guest) pages, merged Players & Controllers into one page, default landing on Host Room / Join Room, and cleaned outdated portable/stream text.",
+  "notes": "OV Remote Play v0.1.8 - Removed hardcoded ZeroTier IP defaults, lazy-loaded 3D Controller page (Guest main chunk reduced to ~60 KB), saved non-secret stream prefs, clamped adaptive quality to Host cap, added one-click Start Room + Stream, collapsible STUN/NAT diagnostics, Guest Copy Diagnostics, PES 2018 align/restore helper controls, and fixed stale tests/versions.",
   "unified": {
     "fileName": "OV-Remote-Play.exe",
-    "url": "https://github.com/saidTools/3.-ov-remote-play-updates/releases/download/v0.1.7/OV-Remote-Play.exe",
-    "sha256": "19bac89fbea11e36b1fc3546ca498e22d5cd55bccc8ebe3e3a7204239f9c944a",
-    "size": 17330688
+    "url": "https://github.com/saidTools/3.-ov-remote-play-updates/releases/download/v0.1.8/OV-Remote-Play.exe",
+    "sha256": "f6a2fb72190a384634975f75a9c97e4bf1ff5bc1b45dd919abb82b6492c5430f",
+    "size": 17402368
   }
 }
